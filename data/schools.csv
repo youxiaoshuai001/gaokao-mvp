@@ -1,0 +1,34 @@
+﻿name,name_en,city,level,tier,type,department,intro
+山东大学,Shandong University,济南,本科,"985,211,双一流",综合,教育部,教育部直属重点综合性大学
+山东师范大学,Shandong Normal University,济南,本科,双一流,师范,省属,山东省属重点师范大学
+山东艺术学院,Shandong University of Arts,济南,本科,,艺术,省属,山东省唯一综合性艺术院校
+山东工艺美术学院,Shandong University of Art & Design,济南,本科,,艺术,省属,中国独立建制艺术设计院校
+济南大学,University of Jinan,济南,本科,,综合,省属,山东省属综合性大学
+山东建筑大学,Shandong Jianzhu University,济南,本科,,理工,省属,山东省建筑类人才培养基地
+齐鲁工业大学,Qilu University of Technology,济南,本科,,理工,省属,山东省属理工类大学
+山东财经大学,Shandong University of Finance and Economics,济南,本科,,财经,省属,山东省属财经类大学
+青岛大学,Qingdao University,青岛,本科,,综合,省属,山东省属重点综合大学
+山东科技大学,Shandong University of Science and Technology,青岛,本科,,理工,省属,山东省属理工类大学
+青岛科技大学,Qingdao University of Science and Technology,青岛,本科,,理工,省属,山东省属理工类大学
+青岛理工大学,Qingdao University of Technology,青岛,本科,,理工,省属,山东省属理工类大学
+山东理工大学,Shandong University of Technology,淄博,本科,,理工,省属,山东省属理工类大学
+曲阜师范大学,Qufu Normal University,曲阜,本科,,师范,省属,山东省属重点师范大学
+聊城大学,Liaocheng University,聊城,本科,,综合,省属,山东省属综合性大学
+临沂大学,Linyi University,临沂,本科,,综合,省属,山东省属综合性大学
+烟台大学,Yantai University,烟台,本科,,综合,省属,山东省属综合性大学
+鲁东大学,Ludong University,烟台,本科,,综合,省属,山东省属综合性大学
+山东农业大学,Shandong Agricultural University,泰安,本科,,农林,省属,山东省属重点农业大学
+潍坊学院,Weifang University,潍坊,本科,,综合,省属,山东省属综合性大学
+枣庄学院,Zaozhuang University,枣庄,本科,,综合,省属,山东省属综合性大学
+德州学院,Dezhou University,德州,本科,,综合,省属,山东省属综合性大学
+泰山学院,Taishan University,泰安,本科,,综合,省属,山东省属综合性大学
+济宁学院,Jining University,济宁,本科,,综合,省属,山东省属综合性大学
+山东女子学院,Shandong Women's University,济南,本科,,综合,省属,山东省属女子高等院校
+清华大学美术学院,"Academy of Arts & Design, Tsinghua University",北京,本科,"985,211,双一流",艺术,教育部,中国顶尖美术设计学院
+中央美术学院,Central Academy of Fine Arts,北京,本科,双一流,艺术,教育部,中国最高美术学府
+中国美术学院,China Academy of Art,杭州,本科,双一流,艺术,省属,国家首批双一流艺术院校
+四川美术学院,Sichuan Fine Arts Institute,重庆,本科,,艺术,省属,西南地区最高美术学府
+广州美术学院,Guangzhou Academy of Fine Arts,广州,本科,,艺术,省属,华南地区唯一高等美术学府
+鲁迅美术学院,LuXun Academy of Fine Arts,沈阳,本科,,艺术,省属,东北地区唯一高等美术学府
+天津美术学院,Tianjin Academy of Fine Arts,天津,本科,,艺术,省属,中国最早美术院校之一
+西安美术学院,Xi'an Academy of Fine Arts,西安,本科,,艺术,省属,西北地区唯一高等美术学府
